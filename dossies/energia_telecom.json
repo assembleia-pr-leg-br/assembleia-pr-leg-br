@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Energia Elétrica e Telecomunicações",
+    "slug": "energia_telecom",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e Lei PR 21.850/2023 (RICMS-PR). Alíquotas definitivas de IBS/CBS e percentuais exatos de cashback dependem de definição do Senado e regulamentação."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "energia_eletrica": "Alíquota interna de 19% para classes residencial, comercial e industrial geral; 18% para eletrificação rural (Lei PR 21.850/2023, vigência 18/03/2024, após adequação à LC 194/2022 que classificou energia como essencial).",
+      "telecomunicacoes": "Alíquota interna de 19,5% no PR (alíquota modal geral, vigente desde 18/03/2024 pela Lei PR 21.850/2023).",
+      "lacunas": [
+        "Regras específicas de ICMS sobre geração distribuída (GD) e subvenções/tarifa social dependem de convênios CONFAZ e enquadramento regulatório."
+      ]
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Real (9,25% não-cumulativo) para distribuidoras, geradoras e operadoras de telecom, além de encargos setoriais específicos (FUST, FUNTTEL, CDE) fora da base de ICMS/PIS/COFINS em hipóteses específicas."
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "imposto_seletivo": "VEDAÇÃO EXPRESSA: A Constituição Federal (EC 132/2023) e a LC 214/2025 vedam expressamente a incidência do Imposto Seletivo (IS) sobre energia elétrica e telecomunicações.",
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (energia elétrica e telecomunicações NÃO integram o regime monofásico dos combustíveis e seguem o regime geral de fornecimento contínuo com alíquota padrão).",
+    "nao_cumulatividade": "Não-cumulatividade plena: empresas e indústrias do regime regular passam a aproveitar créditos integrais de IBS/CBS sobre energia elétrica e serviços de telecomunicação consumidos em suas atividades econômicas (eliminando restrições históricas do ICMS sobre energia administrativa/comercial).",
+    "mecanismos_operacionais": {
+      "recolhimento_energia_art_28": "Art. 28 da LC 214/2025 concentra a responsabilidade pelo recolhimento de IBS/CBS nas distribuidoras (mercado regulado) ou nos agentes alienantes (ambiente de contratação livre - ACL).",
+      "cashback_baixa_renda": "Devolução personalizada (cashback) para famílias do CadÚnico sobre contas de energia elétrica e serviços de telecomunicações, com percentuais ampliados previstos na LC 214/2025 (até 100% da CBS e parcela do IBS para energia)."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Art. 28 da LC 214/2025 (Energia Elétrica)",
+      "regra": "Operações com energia elétrica (geração, transmissão, distribuição e comercialização) são tratadas como fornecimento contínuo com concentração de recolhimento na distribuidora ou alienante no mercado livre."
+    },
+    {
+      "dispositivo": "Vedação Constitucional e Legal do Imposto Seletivo (Livro II, LC 214/2025)",
+      "regra": "Exclusão explícita de energia elétrica e telecomunicações do alcance do Imposto Seletivo (IS)."
+    },
+    {
+      "dispositivo": "Regime de Cashback (LC 214/2025)",
+      "regra": "Devolução de IBS e CBS diretamente na fatura ou ao consumidor de baixa renda (CadÚnico) em energia elétrica e telecomunicações, mitigando regressividade."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Desoneração indireta para indústrias, comércios e prestadores de serviços paranaenses no regime regular, que passam a creditar-se integralmente do IBS/CBS pago em energia elétrica e telecomunicações.",
+      "Proteção de consumidores vulneráveis via mecanismo de cashback na conta de luz e telecom."
+    ],
+    "riscos_e_pressoes": [
+      "Para o consumidor residencial fora do CadÚnico (B2C) e para o produtor rural não contribuinte, a migração da carga atual (~19%/19,5% ICMS + 9,25% PIS/COFINS com base em cascata) para a alíquota padrão única (~26,5%–28%) pode alterar o valor final da fatura dependendo da calibragem final da alíquota.",
+      "Perda da alíquota diferenciada de 18% para eletrificação rural no PR na transição para o IBS."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Impacto arrecadatório para o Estado do Paraná: energia e telecomunicações são historicamente grandes geradores de ICMS na origem/distribuição; com a transição para o IBS no destino, há redistribuição federativa relevante."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de CBS/IBS pendente de Resolução do Senado Federal.",
+    "Regulamentação operacional do cashback direto na fatura das concessionárias (Copel e operadoras de telecom).",
+    "Tratamento definitivo de micro e minigeração distribuída (compensação de energia) em atos infralegais do Comitê Gestor e Receita Federal."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Art. 28, Livro II / IS e regras de Cashback)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "Lei Estadual PR nº 21.850/2023 (ICMS energia 19%/18% rural e telecom 19,5%)",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual PR"
+    }
+  ]
+}

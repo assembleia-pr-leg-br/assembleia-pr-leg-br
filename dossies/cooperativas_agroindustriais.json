@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Cooperativas Agroindustriais",
+    "slug": "cooperativas_agroindustriais",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e legislação estadual do PR. Alíquotas definitivas de IBS/CBS dependem de resolução do Senado Federal e estão marcadas como lacunas."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "aliquota_modal_pr": "19,5% (Lei PR 21.850/2023, vigência a partir de 18/03/2024, art. 17, V, RICMS-PR)",
+      "tratamento_setorial": "Operações internas com insumos e produtos agropecuários no PR contam amplamente com diferimento (especialmente na entrega do cooperado à cooperativa), redução de base de cálculo ou isenção (ex.: produtos da cesta básica na saída ao consumidor final). Operações interestaduais seguem alíquotas de 7% ou 12% (ou 4% importados), com forte dependência de regimes especiais e créditos presumidos estaduais.",
+      "lacunas": [
+        "Alíquota efetiva varia conforme NCM (grãos, leite, carnes, derivados industrializados) e enquadramento em diferimento ou crédito presumido específico do RICMS-PR."
+      ]
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Real (não-cumulativo: 1,65% PIS e 7,6% COFINS = 9,25%) com exclusões/deduções específicas aplicáveis às sociedades cooperativas (atos cooperativos e sobras), além de suspensão de PIS/COFINS na venda de insumos/matérias-primas agropecuárias (Leis 10.925/2004 e 12.350/2010) e crédito presumido agroindustrial.",
+      "regime_alternativo": "Alíquota zero para itens específicos de cesta básica e fertilizantes/defensivos na legislação federal vigente pré-reforma.",
+      "lacunas": [
+        "Percentual exato de crédito presumido de PIS/COFINS varia conforme o produto agroindustrial (ex.: soja, milho, leite, suínos, aves)."
+      ]
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Contribuição sobre Bens e Serviços - Federal)",
+      "IBS (Imposto sobre Bens e Serviços - Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir por Resolução do Senado Federal (estimativas oficiais do Ministério da Fazenda / trava de referência na LC 214/2025 situam-se na faixa de ~26,5% a 28%, sem definição definitiva fechada — ver lacunas).",
+    "nao_cumulatividade": "Não-cumulatividade plena sobre aquisições de bens e serviços ligados à atividade econômica, com possibilidade de transferência de créditos do associado contribuinte para a cooperativa (art. 272 da LC 214/2025).",
+    "mecanismos_operacionais": {
+      "tributacao_destino": "Art. 11 da LC 214/2025: IBS e CBS passam a ser devidos no local de destino/consumo, encerrando a guerra fiscal na origem.",
+      "split_payment": "Arts. 31 a 35 da LC 214/2025: retenção automática dos tributos na liquidação financeira (impacto direto no capital de giro quando houver vendas tributadas a terceiros).",
+      "portal_consumo": "Opção pelo regime específico de cooperativas formalizada digitalmente no Portal Tributação sobre Consumo, com envio obrigatório da listagem de associados ativos."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Art. 271 da LC 214/2025 (Regime Específico e Facultativo das Sociedades Cooperativas)",
+      "regra": "Redução a zero (alíquota 0%) de IBS e CBS no ato cooperativo: (i) entrega da produção do associado à cooperativa; (ii) fornecimento de insumos/bens/serviços da cooperativa ao associado no regime regular; (iii) operações entre cooperativas singulares, centrais, federações, confederações e bancos cooperativos.",
+      "condicao_critica": "Se o fornecimento de bens materiais pela cooperativa ocorrer para cooperado NÃO contribuinte (ex.: produtor abaixo de R$ 3,6 milhões), aplica-se alíquota zero mediante anulação proporcional dos créditos apropriados anteriormente pela cooperativa."
+    },
+    {
+      "dispositivo": "Art. 272 da LC 214/2025",
+      "regra": "Transferência de créditos acumulados e créditos presumidos do associado (regime regular) para a cooperativa na entrega da produção."
+    },
+    {
+      "dispositivo": "Art. 164 da LC 214/2025",
+      "regra": "Produtor rural (PF ou PJ) e produtor integrado com receita bruta anual inferior a R$ 3.600.000,00 (atualizados pelo IPCA) são não contribuintes por padrão, gerando crédito presumido à cooperativa/adquirente no regime regular."
+    },
+    {
+      "dispositivo": "Art. 128 e Anexo IX da LC 214/2025",
+      "regra": "Redução de 60% nas alíquotas de IBS e CBS para insumos agropecuários e aquícolas listados (fertilizantes, defensivos, sementes, rações, etc.)."
+    },
+    {
+      "dispositivo": "Art. 125 e Anexo I da LC 214/2025",
+      "regra": "Alíquota zero (redução de 100%) nas vendas finais de produtos da Cesta Básica Nacional de Alimentos (ex.: arroz, feijão, leite, carnes listadas). Atenção: vendas a terceiros não cooperados fora da Cesta Básica seguem tributação normal ou redução de 60% aplicável a alimentos específicos."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Segurança jurídica constitucional e infraconstitucional para o ato cooperativo no PR (evitando contenciosos históricos de PIS/COFINS e ICMS sobre repasses e insumos aos associados).",
+      "Manutenção de competitividade nas operações integradas entre cooperativas singulares e centrais paranaenses (forte presença no Oeste, Sudoeste, Norte e Campos Gerais).",
+      "Desoneração de investimentos industriais (bens de capital/armazenagem/agroindústria) com aproveitamento pleno de créditos."
+    ],
+    "riscos_e_pressoes": [
+      "Decisão estratégica anual (irretratável no ano-calendário) entre optar pelo regime específico do art. 271 ou permanecer no regime regular, exigindo modelagem por mix de vendas (mercado interno, exportação, B2B vs consumidor final).",
+      "Risco de acúmulo de créditos ou anulação de créditos no fornecimento de insumos a pequenos cooperados não contribuintes.",
+      "Pressão sobre fluxo de caixa pelo split payment nas vendas tributadas a terceiros e necessidade de adequação de ERPs cooperativos."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Substituição gradual de benefícios de ICMS-PR (créditos presumidos e diferimentos estaduais) até 2032, demandando acompanhamento do Fundo de Compensação de Benefícios Fiscais.",
+      "Impacto na arrecadação municipal/estadual de polos cooperativistas exportadores com a transição para o princípio do destino."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de CBS e IBS (pendente de Resolução do Senado Federal e calibração na transição 2026–2033).",
+    "Percentuais exatos de crédito presumido aplicáveis às aquisições de produtores rurais não contribuintes (< R$ 3,6M) em cada cadeia (sujeito a atualização/regulamentação periódica).",
+    "Simulação quantitativa por cooperativa paranaense depende de dados privados (mix de associados contribuintes vs não contribuintes, % exportação, % Cesta Básica)."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 11, 31-35, 125, 128, 164, 271-272; Anexos I e IX)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "Lei Estadual PR nº 21.850/2023 e Lei nº 11.580/1996 (ICMS-PR, alíquota modal 19,5%)",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual PR"
+    }
+  ]
+}

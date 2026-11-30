@@ -1,0 +1,370 @@
+[
+  {
+    "AADV_ID": 1,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 2,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 3,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 4,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2028-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 5,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2029-01-01",
+    "AADV_FIM_VIGENCIA": "2029-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 6,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2030-01-01",
+    "AADV_FIM_VIGENCIA": "2030-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 7,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2031-01-01",
+    "AADV_FIM_VIGENCIA": "2031-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 8,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2032-01-01",
+    "AADV_FIM_VIGENCIA": "2032-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 9,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2033-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 10,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2028-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 11,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2029-01-01",
+    "AADV_FIM_VIGENCIA": "2029-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 12,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2030-01-01",
+    "AADV_FIM_VIGENCIA": "2030-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 13,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2031-01-01",
+    "AADV_FIM_VIGENCIA": "2031-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 14,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2032-01-01",
+    "AADV_FIM_VIGENCIA": "2032-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 15,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2033-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 16,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2028-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 17,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2029-01-01",
+    "AADV_FIM_VIGENCIA": "2029-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 18,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2030-01-01",
+    "AADV_FIM_VIGENCIA": "2030-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 19,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2031-01-01",
+    "AADV_FIM_VIGENCIA": "2031-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 20,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2032-01-01",
+    "AADV_FIM_VIGENCIA": "2032-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 21,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2033-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 22,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2028-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 23,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2029-01-01",
+    "AADV_FIM_VIGENCIA": "2029-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 24,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2030-01-01",
+    "AADV_FIM_VIGENCIA": "2030-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 25,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2031-01-01",
+    "AADV_FIM_VIGENCIA": "2031-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 26,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2032-01-01",
+    "AADV_FIM_VIGENCIA": "2032-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 27,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2033-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 28,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2028-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 29,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2029-01-01",
+    "AADV_FIM_VIGENCIA": "2029-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 30,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2030-01-01",
+    "AADV_FIM_VIGENCIA": "2030-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 31,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2031-01-01",
+    "AADV_FIM_VIGENCIA": "2031-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 32,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2032-01-01",
+    "AADV_FIM_VIGENCIA": "2032-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 33,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2033-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 34,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 35,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 36,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 37,
+    "AADV_VALOR": null,
+    "AADV_TBTO_ID": 1,
+    "AADV_INICIO_VIGENCIA": "2027-01-01",
+    "AADV_FIM_VIGENCIA": "2033-12-31",
+    "AADV_CLTR_ID": null
+  },
+  {
+    "AADV_ID": 39,
+    "AADV_VALOR": 0.9,
+    "AADV_TBTO_ID": 2,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 5
+  },
+  {
+    "AADV_ID": 40,
+    "AADV_VALOR": 0.1,
+    "AADV_TBTO_ID": 3,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 5
+  },
+  {
+    "AADV_ID": 41,
+    "AADV_VALOR": 0.0,
+    "AADV_TBTO_ID": 4,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 5
+  },
+  {
+    "AADV_ID": 45,
+    "AADV_VALOR": 0.9,
+    "AADV_TBTO_ID": 2,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 6
+  },
+  {
+    "AADV_ID": 46,
+    "AADV_VALOR": 0.1,
+    "AADV_TBTO_ID": 3,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 6
+  },
+  {
+    "AADV_ID": 47,
+    "AADV_VALOR": 0.0,
+    "AADV_TBTO_ID": 4,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 6
+  },
+  {
+    "AADV_ID": 60,
+    "AADV_VALOR": 3.285,
+    "AADV_TBTO_ID": 2,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 67
+  },
+  {
+    "AADV_ID": 61,
+    "AADV_VALOR": 0.365,
+    "AADV_TBTO_ID": 3,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 67
+  },
+  {
+    "AADV_ID": 62,
+    "AADV_VALOR": 0.0,
+    "AADV_TBTO_ID": 4,
+    "AADV_INICIO_VIGENCIA": "2026-01-01",
+    "AADV_FIM_VIGENCIA": "2026-12-31",
+    "AADV_CLTR_ID": 67
+  }
+]

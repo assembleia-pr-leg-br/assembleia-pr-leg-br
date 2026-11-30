@@ -1,0 +1,70 @@
+{
+  "origem": "Receita Federal do Brasil (calculadora-rtc-regime-regular & calculadora-rtc-simples-nacional)",
+  "data_extracao": "2026-11-30",
+  "total_tabelas_no_schema": 56,
+  "total_tabelas_populadas": 45,
+  "total_tabelas_vazias": 11,
+  "tabelas_vazias_detalhe": [
+    {
+      "tabela": "AJUSTE",
+      "linhas": 0,
+      "motivo_tecnico": "Estrutura DDL criada para fatores de ajuste por tributo/classificacao (TRTR_IN_POSSUI_AJUSTE), porem a RFB nao carregou registros nesta tabela; os tratamentos com ajuste sao tratados como pendentes/nao implementados na API."
+    },
+    {
+      "tabela": "ALIQUOTA_PADRAO",
+      "linhas": 0,
+      "motivo_tecnico": "Criada inicialmente no baseline B0001, mas expurgada expressamente na migracao V0015 ('exclusao_aliquotas_padrao_ficticias') porque aliquotas padrao de IBS estadual e municipal dependem de leis especificas de cada ente federativo."
+    },
+    {
+      "tabela": "ALIQUOTA_AD_REM_SERVICO",
+      "linhas": 0,
+      "motivo_tecnico": "A LC 214/2025 nao preve aliquotas ad rem fixas em valor monetario sobre servicos (NBS) no escopo atual da calculadora oficial."
+    },
+    {
+      "tabela": "ALIQUOTA_AD_VALOREM_SERVICO",
+      "linhas": 0,
+      "motivo_tecnico": "Tabela de aliquotas ad valorem especificas por NBS permanece vazia; servicos utilizam aliquotas de referencia/padrao ou percentuais setoriais uniformes."
+    },
+    {
+      "tabela": "APROPRIACAO_CREDITO_ADQUIRENTE",
+      "linhas": 0,
+      "motivo_tecnico": "Estrutura DDL para regras especificas de apropriacao de creditos pelo adquirente, sem dados inseridos nas cargas oficiais disponiveis no repositorio."
+    },
+    {
+      "tabela": "ATOR_CLASSIFICACAO_FUNDAMENTACAO",
+      "linhas": 0,
+      "motivo_tecnico": "Vinculo associativo entre atores, classificacoes e fundamentacoes legais; a RFB manteve os vinculos diretos em ATOR_CLASSIFICACAO e FUNDAMENTACAO_CLASSIFICACAO sem popular esta tabela intermediaria."
+    },
+    {
+      "tabela": "EXCECAO_AD_REM_PRODUTO",
+      "linhas": 0,
+      "motivo_tecnico": "Nao existem excecoes cadastradas para aliquotas ad rem de produtos na versao atual da calculadora oficial."
+    },
+    {
+      "tabela": "EXCECAO_AD_REM_SERVICO",
+      "linhas": 0,
+      "motivo_tecnico": "Sem aliquotas ad rem em servicos, inexistindo tambem excecoes associadas."
+    },
+    {
+      "tabela": "EXCECAO_AD_VALOREM_SERVICO",
+      "linhas": 0,
+      "motivo_tecnico": "Nenhuma excecao a aliquotas ad valorem de servicos cadastrada na base oficial."
+    },
+    {
+      "tabela": "EXCECAO_NBS_APLICAVEL",
+      "linhas": 0,
+      "motivo_tecnico": "Nao ha excecoes cadastradas para NBS aplicaveis a classificacoes tributarias (todas as NBS aplicaveis sao diretas sem excecoes listadas)."
+    },
+    {
+      "tabela": "REDUTOR",
+      "linhas": 0,
+      "motivo_tecnico": "A tabela generica REDUTOR permanece vazia; o redutor efetivo implementado pela RFB para compras governamentais foi criado na tabela especifica REDUTOR_COMPRA_GOVERNAMENTAL (1 linha carregada)."
+    }
+  ],
+  "lacunas_colunares_observadas": [
+    "CLASSIFICACAO_TRIBUTARIA.CLTR_ANEXO: nulo para classificacoes gerais de IBS/CBS que nao integram anexos especificos de reducao.",
+    "CLASSIFICACAO_TRIBUTARIA.CLTR_FIM_VIGENCIA: nulo para classificacoes com vigencia indeterminada.",
+    "FUNDAMENTACAO_LEGAL.FDLG_FIM_VIGENCIA: nulo para dispositivos da LC 214/2025 atualmente em vigor.",
+    "ALIQUOTA_AD_VALOREM.AADV_VALOR: nulo para tributo IS (TBTO_ID=1) conforme migracao afterMigrate.sql da RFB."
+  ]
+}

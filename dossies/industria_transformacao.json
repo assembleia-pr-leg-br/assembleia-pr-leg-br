@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Indústria de Transformação",
+    "slug": "industria_transformacao",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e legislação estadual do PR. Alíquotas específicas dependem de NCM e da alíquota padrão a ser fixada pelo Senado."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "aliquota_modal_pr": "19,5% (Lei PR 21.850/2023)",
+      "tratamento_setorial": "Ampla utilização de Substituição Tributária (ICMS-ST) em diversos segmentos (autopeças, materiais de construção, bebidas, eletroeletrônicos, etc.) e incentivos fiscais estaduais (ex.: programa Paraná Competitivo com dilação de prazo / créditos presumidos / diferimento em bens de capital e insumos).",
+      "lacunas": [
+        "Carga efetiva de ICMS varia fortemente conforme NCM, incidência de ICMS-ST (MVA) e enquadramento individual em regimes do Paraná Competitivo."
+      ]
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Real (9,25% não-cumulativo) com limitações ao conceito de insumo e aproveitamento parcelado/restrito de créditos sobre ativo imobilizado; ou Lucro Presumido (3,65%)."
+    },
+    "ipi": {
+      "regime_geral": "Alíquotas variáveis por NCM conforme TIPI (0% a >30% em bens específicos), com efeito cumulativo em cadeias não totalmente integradas."
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)",
+      "Imposto Seletivo (IS) - apenas para itens específicos prejudiciais à saúde/meio ambiente (arts. 409-438)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (regra geral: alíquota padrão; IPI zerado a partir de 2027, salvo produtos que concorram com a Zona Franca de Manaus).",
+    "nao_cumulatividade": "Não-cumulatividade plena e crédito financeiro amplo: aquisição de bens de capital (máquinas e equipamentos), energia, telecomunicações, serviços de TI, logística e insumos industriais passam a gerar crédito integral e imediato de IBS/CBS.",
+    "mecanismos_operacionais": {
+      "fim_icms_st": "Extinção progressiva da Substituição Tributária (ICMS-ST) e da guerra fiscal de origem, migrando para tributação no destino.",
+      "split_payment": "Arts. 31 a 35 da LC 214/2025: retenção automática do IBS/CBS na liquidação financeira (reduzindo o capital de giro antes financiado pelo prazo entre venda e recolhimento)."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Regimes de Bens de Capital e Desoneração de Investimentos (LC 214/2025)",
+      "regra": "Previsão de crédito integral/imediato e hipóteses de suspensão na aquisição/importação de bens de capital por contribuintes no regime regular, eliminando o resíduo tributário sobre a formação de capital fixo industrial."
+    },
+    {
+      "dispositivo": "Art. 125 / Art. 128 / Anexos da LC 214/2025",
+      "regra": "Indústrias de alimentos essenciais (Anexo I - 0%), insumos agropecuários (Anexo IX - redução 60%) ou dispositivos médicos/medicamentos listados contam com reduções específicas conforme NCM."
+    },
+    {
+      "dispositivo": "Arts. 409 a 438 da LC 214/2025 (Imposto Seletivo)",
+      "regra": "Incidência monofásica adicional de IS sobre segmentos industriais específicos: veículos, cigarros, bebidas alcoólicas, bebidas açucaradas e bens minerais extraídos."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Eliminação do efeito cascata ('resíduo tributário') em cadeias longas da indústria paranaense (automotiva, metalmecânica, papel e celulose, madeira/móveis, linha branca e alimentos).",
+      "Desoneração completa de investimentos em modernização fabril (máquinas, automação, energia) e exportações industriais.",
+      "Fim da complexidade interestadual de DIFAL e ICMS-ST."
+    ],
+    "riscos_e_pressoes": [
+      "Perda gradual dos benefícios fiscais estaduais de ICMS (Paraná Competitivo) até 2032, podendo alterar a atratividade locacional do PR frente a outros estados se não houver novas políticas de desenvolvimento não tributárias.",
+      "Pressão severa sobre o capital de giro causada pelo split payment em vendas industriais com prazos longos de faturamento.",
+      "Impacto do Imposto Seletivo no polo automotivo da Região Metropolitana de Curitiba e em indústrias de bebidas."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Acompanhamento da transição dos incentivos do Paraná Competitivo e acesso das indústrias paranaenses ao Fundo de Compensação de Benefícios Fiscais (EC 132/2023)."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de IBS/CBS pendente de Resolução do Senado.",
+    "Alíquotas específicas do Imposto Seletivo (IS) para veículos e bebidas dependem de lei ordinária específica.",
+    "Lista exata de NCMs sujeitos à manutenção parcial de IPI por conta da Zona Franca de Manaus."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 31-35, 409-438 e regimes de bens de capital)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "SEFA-PR / Programa Paraná Competitivo e RICMS-PR",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual PR"
+    }
+  ]
+}

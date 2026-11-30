@@ -1,0 +1,18 @@
+[
+  {
+    "AARE_ID": 1,
+    "AARE_VALOR": null,
+    "AARE_UNMD_ID": 2,
+    "AARE_TBTO_ID": 1,
+    "AARE_INICIO_VIGENCIA": "2027-01-01",
+    "AARE_FIM_VIGENCIA": "2033-12-31"
+  },
+  {
+    "AARE_ID": 2,
+    "AARE_VALOR": null,
+    "AARE_UNMD_ID": 2,
+    "AARE_TBTO_ID": 1,
+    "AARE_INICIO_VIGENCIA": "2027-01-01",
+    "AARE_FIM_VIGENCIA": "2033-12-31"
+  }
+]

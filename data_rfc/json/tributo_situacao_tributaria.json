@@ -1,0 +1,429 @@
+[
+  {
+    "TRST_ID": 1,
+    "TRST_SITR_ID": 1,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 2,
+    "TRST_SITR_ID": 1,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 3,
+    "TRST_SITR_ID": 1,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 4,
+    "TRST_SITR_ID": 2,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 5,
+    "TRST_SITR_ID": 2,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 6,
+    "TRST_SITR_ID": 2,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 7,
+    "TRST_SITR_ID": 3,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 8,
+    "TRST_SITR_ID": 3,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 9,
+    "TRST_SITR_ID": 3,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 10,
+    "TRST_SITR_ID": 4,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 11,
+    "TRST_SITR_ID": 4,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 12,
+    "TRST_SITR_ID": 4,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 13,
+    "TRST_SITR_ID": 5,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 14,
+    "TRST_SITR_ID": 5,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 15,
+    "TRST_SITR_ID": 5,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 16,
+    "TRST_SITR_ID": 6,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 17,
+    "TRST_SITR_ID": 6,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 18,
+    "TRST_SITR_ID": 6,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 19,
+    "TRST_SITR_ID": 7,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 20,
+    "TRST_SITR_ID": 7,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 21,
+    "TRST_SITR_ID": 7,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 22,
+    "TRST_SITR_ID": 8,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 23,
+    "TRST_SITR_ID": 8,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 24,
+    "TRST_SITR_ID": 8,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 25,
+    "TRST_SITR_ID": 9,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 26,
+    "TRST_SITR_ID": 9,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 27,
+    "TRST_SITR_ID": 9,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 28,
+    "TRST_SITR_ID": 10,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 29,
+    "TRST_SITR_ID": 10,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 30,
+    "TRST_SITR_ID": 10,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 31,
+    "TRST_SITR_ID": 11,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 32,
+    "TRST_SITR_ID": 11,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 33,
+    "TRST_SITR_ID": 11,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 34,
+    "TRST_SITR_ID": 12,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 35,
+    "TRST_SITR_ID": 12,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 36,
+    "TRST_SITR_ID": 12,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 37,
+    "TRST_SITR_ID": 13,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 38,
+    "TRST_SITR_ID": 13,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 39,
+    "TRST_SITR_ID": 13,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 40,
+    "TRST_SITR_ID": 14,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 41,
+    "TRST_SITR_ID": 14,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 42,
+    "TRST_SITR_ID": 14,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 43,
+    "TRST_SITR_ID": 15,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 44,
+    "TRST_SITR_ID": 15,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 45,
+    "TRST_SITR_ID": 15,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 46,
+    "TRST_SITR_ID": 16,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 47,
+    "TRST_SITR_ID": 16,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 48,
+    "TRST_SITR_ID": 16,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 49,
+    "TRST_SITR_ID": 17,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 50,
+    "TRST_SITR_ID": 17,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 51,
+    "TRST_SITR_ID": 17,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 52,
+    "TRST_SITR_ID": 18,
+    "TRST_TBTO_ID": 2,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 53,
+    "TRST_SITR_ID": 18,
+    "TRST_TBTO_ID": 3,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 54,
+    "TRST_SITR_ID": 18,
+    "TRST_TBTO_ID": 4,
+    "TRST_INICIO_VIGENCIA": "2026-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 55,
+    "TRST_SITR_ID": 19,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 56,
+    "TRST_SITR_ID": 20,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 57,
+    "TRST_SITR_ID": 21,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 58,
+    "TRST_SITR_ID": 22,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 59,
+    "TRST_SITR_ID": 23,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 60,
+    "TRST_SITR_ID": 24,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  },
+  {
+    "TRST_ID": 61,
+    "TRST_SITR_ID": 25,
+    "TRST_TBTO_ID": 1,
+    "TRST_INICIO_VIGENCIA": "2027-01-01",
+    "TRST_FIM_VIGENCIA": null
+  }
+]

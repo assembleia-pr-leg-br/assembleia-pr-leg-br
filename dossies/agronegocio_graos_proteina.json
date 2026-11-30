@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Agronegócio (Grãos e Proteína Animal)",
+    "slug": "agronegocio_graos_proteina",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e RICMS-PR. Lacunas de alíquotas futuras e percentuais regulamentares estão explicitamente sinalizadas."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "aliquota_modal_pr": "19,5% (Lei PR 21.850/2023)",
+      "tratamento_setorial": "Cadeia de grãos (soja, milho, trigo) e proteína animal (aves, suínos, bovinos, peixes) opera no PR com amplo uso de diferimento nas operações internas com produtor rural, isenção de ICMS na cesta básica ao consumidor final (incluindo proteínas animais no varejo interno do PR), além de imunidade/não incidência nas exportações (Lei Kandir).",
+      "lacunas": [
+        "Carga efetiva de ICMS em operações interestaduais (7% ou 12%) e acúmulo de saldo credor exportador dependem do perfil de cada frigorífico/esmagadora."
+      ]
+    },
+    "pis_cofins": {
+      "regime_geral": "Suspensão de PIS/COFINS na venda de grãos e animais vivos para agroindústrias no Lucro Real (Lei 10.925/2004), com direito a crédito presumido pela agroindústria adquirente; alíquota zero em itens específicos de rações, fertilizantes, defensivos e carnes na ponta final; imunidade nas exportações.",
+      "lacunas": [
+        "Percentuais de crédito presumido atuais variam por NCM e destinação (mercado interno vs exportação)."
+      ]
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (referência legal/estimativa oficial ~26,5%–28%, não definitiva).",
+    "nao_cumulatividade": "Não-cumulatividade plena para contribuintes no regime regular (frigoríficos, esmagadoras, tradings e produtores optantes), eliminando o resíduo tributário oculto sobre energia, frete, embalagens, máquinas e serviços.",
+    "mecanismos_operacionais": {
+      "exportacoes": "Imunidade total de IBS e CBS nas exportações de grãos e carnes, com manutenção e ressarcimento ágil dos créditos acumulados na cadeia.",
+      "produtor_nao_contribuinte": "Dispensa de apuração direta para pequenos produtores e integrados (< R$ 3,6M/ano), substituída por crédito presumido na agroindústria compradora."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Art. 164 da LC 214/2025",
+      "regra": "Produtor rural (PF ou PJ) e produtor rural integrado (avicultura/suinocultura/piscicultura, muito forte no PR) com receita bruta anual inferior a R$ 3.600.000,00 (atualizados pelo IPCA) não são contribuintes de IBS/CBS por padrão, podendo optar facultativamente pelo regime regular (opção irretratável no ano-calendário)."
+    },
+    {
+      "dispositivo": "Crédito Presumido na Adquirente (LC 214/2025)",
+      "regra": "Agroindústrias, frigoríficos e tradings no regime regular apropriam crédito presumido de IBS/CBS ao adquirir produção de produtor rural ou integrado não contribuinte."
+    },
+    {
+      "dispositivo": "Art. 128 e Anexo IX da LC 214/2025",
+      "regra": "Redução de 60% nas alíquotas de IBS e CBS para insumos agropecuários e aquícolas listados (fertilizantes, corretivos, defensivos, sementes, mudas, rações), além de hipóteses de diferimento previstas em lei."
+    },
+    {
+      "dispositivo": "Art. 125 e Anexo I da LC 214/2025",
+      "regra": "Alíquota zero (redução de 100%) de IBS e CBS para produtos da Cesta Básica Nacional de Alimentos, abrangendo carnes bovina, suína, ovina, caprina, de aves e peixes, além de arroz, feijão e outros itens essenciais listados no Anexo I."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Proteção direta à avicultura e suinocultura integradas do Paraná (art. 164), evitando burocratização fiscal para milhares de pequenos produtores integrados.",
+      "Desoneração de proteínas animais no consumo nacional via Anexo I (alíquota zero), mantendo competitividade das carnes paranaenses no mercado doméstico.",
+      "Fim do acúmulo crônico de créditos de ICMS/PIS/COFINS na exportação de soja, milho e frango pelo Porto de Paranaguá, caso o ressarcimento eletrônico do IBS/CBS funcione nos prazos legais."
+    ],
+    "riscos_e_pressoes": [
+      "Produtores rurais acima de R$ 3,6M/ano ou com alto investimento em máquinas/tecnologia precisarão avaliar a opção pelo regime regular para não perder créditos.",
+      "Insumos com redução de 60% (e não 100%) podem gerar variação de custo financeiro caso o produtor não contribuinte não consiga repassar integralmente o imposto via preço/crédito presumido."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Monitoramento da transição dos regimes de diferimento e créditos presumidos de ICMS-PR (2029–2032) para evitar perda de competitividade frente a outros estados produtores."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão definitiva de CBS/IBS pendente de Resolução do Senado Federal.",
+    "Percentual exato e metodologia de atualização anual do crédito presumido na aquisição de produtor rural não contribuinte.",
+    "Lista detalhada por NCM de subprodutos industriais/processados de carne ou grãos que fiquem fora do Anexo I (Cesta Básica) e sujeitos à redução de 60% ou alíquota padrão."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 125, 128, 164; Anexos I e IX)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "RICMS-PR / Secretaria da Fazenda do Paraná (Cesta Básica e Diferimento)",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual PR"
+    }
+  ]
+}

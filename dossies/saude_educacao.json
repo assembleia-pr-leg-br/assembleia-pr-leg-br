@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Saúde e Educação",
+    "slug": "saude_educacao",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 (Arts. 129, 130, Anexos II e III) e legislação vigente. Alíquotas finais dependem da alíquota padrão a ser fixada pelo Senado."
+  },
+  "regime_atual": {
+    "iss": {
+      "aliquota_municipal": "2% a 5% sobre serviços médicos, hospitalares, laboratoriais e educacionais (LC 116/2003), frequentemente com alíquotas reduzidas em municípios paranaenses ou regime fixo para sociedades uniprofissionais médicas."
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Presumido (3,65% cumulativo) amplamente adotado por clínicas, laboratórios e instituições privadas de ensino; ou Lucro Real (9,25% não-cumulativo) em grandes redes hospitalares. Entidades beneficentes/filantrópicas certificadas (CEBAS) e instituições de educação sem fins lucrativos gozam de imunidade/isenção."
+    },
+    "icms_pr": {
+      "tratamento_setorial": "Não incide sobre prestação de serviços de saúde e educação; incide sobre aquisição de insumos médicos, medicamentos e equipamentos (19,5% modal no PR ou convênios de isenção específicos para equipamentos/medicamentos hospitalares)."
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal; sobre a alíquota padrão aplicam-se os redutores constitucionais/legais de 60% (recolhimento de 40% da alíquota padrão).",
+    "nao_cumulatividade": "Não-cumulatividade plena sobre insumos tributados (energia, equipamentos médicos/laboratoriais, software de gestão, manutenção, insumos hospitalares), compensando parte da elevação nominal frente ao antigo regime cumulativo."
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Art. 129 e Anexo II da LC 214/2025 (Serviços de Educação)",
+      "regra": "Redução de 60% nas alíquotas de IBS e CBS para serviços educacionais listados na NBS (ensino infantil, fundamental, médio, técnico, superior, pós-graduação). Restrito à prestação educacional principal, NÃO abrangendo atividades acessórias (ex.: venda de material didático ou locação de espaços)."
+    },
+    {
+      "dispositivo": "Art. 130 e Anexo III da LC 214/2025 (Serviços de Saúde Humana)",
+      "regra": "Redução de 60% nas alíquotas de IBS e CBS para serviços de saúde humana listados (consultas médicas, exames de imagem/laboratórios, serviços hospitalares, psicologia, fisioterapia, fonoaudiologia, nutrição, odontologia, etc.)."
+    },
+    {
+      "dispositivo": "Regra de Glosas Médicas (Art. 130 da LC 214/2025)",
+      "regra": "Valores glosados por auditorias de planos de saúde e não pagos ao prestador NÃO integram a base de cálculo de IBS e CBS."
+    },
+    {
+      "dispositivo": "Planos de Saúde (Regime Específico LC 214/2025)",
+      "regra": "Operadoras de planos de saúde contam com regime específico de apuração sobre a receita deduzida de indenizações/sinistros e redução de 60% aplicável conforme regras do setor."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Segurança jurídica na exclusão de glosas médicas da base de cálculo (reduzindo bitributação histórica de clínicas e hospitais no PR).",
+      "Aproveitamento amplo de créditos na modernização de equipamentos hospitalares, laboratoriais e infraestrutura educacional.",
+      "Manutenção de imunidade constitucional para instituições educacionais e de assistência social sem fins lucrativos (CEBAS)."
+    ],
+    "riscos_e_pressoes": [
+      "Como saúde e educação são intensivos em folha salarial (que não gera crédito) e atualmente operam majoritariamente no Lucro Presumido (3,65% + ISS de 2%–5%), mesmo com redução de 60% (40% de ~27% = ~10,8%), pode haver aumento de carga tributária nominal para prestadores B2C.",
+      "Necessidade de segregar receitas educacionais principais (redução de 60%) de receitas acessórias (alíquota cheia) nas escolas e universidades privadas do PR."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Impacto potencial sobre mensalidades escolares e serviços de saúde privados no PR, além de atenção aos convênios de saúde prestados por santas casas e hospitais filantrópicos paranaenses."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de CBS/IBS pendente de Resolução do Senado Federal (impede cravar a alíquota efetiva exata pós-redução de 60%).",
+    "Enquadramento detalhado por código NBS de serviços híbridos/telemedicina e cursos livres fora do Anexo II.",
+    "Regulamentação operacional da apuração específica das operadoras de planos de saúde."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 129, 130; Anexos II e III)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "LC 116/2003 (ISS) e legislação federal de PIS/COFINS",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
+      "tipo": "Legislação Federal"
+    }
+  ]
+}

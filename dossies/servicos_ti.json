@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Serviços e Tecnologia da Informação (TI)",
+    "slug": "servicos_ti",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025. Alíquotas definitivas de IBS/CBS e impacto líquido por porte/regime atual dependem da folha salarial vs insumos e da alíquota padrão do Senado."
+  },
+  "regime_atual": {
+    "iss": {
+      "aliquota_municipal": "2% a 5% (LC 116/2003), com alíquota mínima de 2% frequentemente praticada em polos de tecnologia e serviços para desenvolvimento de software, SaaS e consultoria.",
+      "icms_pr": "Não incide sobre prestação de serviços puros de TI (conforme jurisprudência do STF sobre licenciamento de software / SaaS sujeito ao ISS)."
+    },
+    "pis_cofins": {
+      "regime_cumulativo_presumido": "3,65% (0,65% PIS + 3,0% COFINS) no Lucro Presumido — regime predominante em empresas de TI de médio porte, sem direito a créditos.",
+      "regime_nao_cumulativo_real": "9,25% (1,65% PIS + 7,6% COFINS) no Lucro Real, com aproveitamento restrito de créditos (folha de pagamento não gera crédito)."
+    },
+    "simples_nacional": "Anexos III ou V (dependendo do Fator R — proporção da folha salarial sobre o faturamento)."
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (setor de TI e serviços gerais submetido à alíquota padrão integral, salvo profissões intelectuais regulamentadas específicas do art. 127).",
+    "nao_cumulatividade": "Não-cumulatividade plena sobre insumos tecnológicos (cloud computing, licenças de software de terceiros, servidores, hardware, energia, aluguel e serviços especializados). Folha de pagamento continua NÃO gerando crédito de IBS/CBS.",
+    "mecanismos_operacionais": {
+      "tributacao_destino": "IBS devido no município do tomador/consumidor do serviço, encerrando disputas municipais sobre local do estabelecimento prestador.",
+      "exportacao_servicos": "Art. 79 da LC 214/2025: imunidade nas exportações de serviços de TI e bens imateriais com manutenção integral dos créditos na cadeia, desde que o consumo/fruição ocorra efetivamente no exterior."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Regra Geral (Alíquota Padrão) para TI e Serviços Corporativos",
+      "regra": "Empresas de software, SaaS, consultoria de TI, BPO e serviços gerais NÃO contam com redução de alíquota na LC 214/2025, passando da carga atual típica de 5,65%–8,65% (Presumido + ISS) para a alíquota padrão cheia."
+    },
+    {
+      "dispositivo": "Art. 127 da LC 214/2025 (Profissões Intelectuais Regulamentadas)",
+      "regra": "Redução de 30% na alíquota padrão (recolhimento de 70%) apenas para profissões intelectuais de natureza científica, literária ou artística submetidas à fiscalização de conselho profissional (ex.: contadores, advogados, engenheiros, arquitetos, administradores), cumpridos requisitos societários cumulativos. Profissionais de TI sem conselho regulamentado não se enquadram."
+    },
+    {
+      "dispositivo": "Art. 79 da LC 214/2025 (Exportação de Serviços)",
+      "regra": "Imunidade de IBS/CBS para serviços de TI consumidos no exterior, com direito a ressarcimento de créditos de nuvem e infraestrutura. Em contratos híbridos (matriz externa com usuários no Brasil), há segregação proporcional da base."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Empresas de TI que vendem para clientes B2B no regime regular passam a transferir 100% de crédito de IBS/CBS ao contratante, reduzindo a resistência comercial ao repasse de preço.",
+      "Exportadoras de software e serviços digitais do PR (polos de Curitiba, Londrina, Maringá, Pato Branco, Cascavel) mantêm imunidade e passam a recuperar créditos de infraestrutura e nuvem."
+    ],
+    "riscos_e_pressoes": [
+      "Forte aumento da carga nominal para empresas de serviços e TI intensivas em mão de obra (folha não gera crédito) que hoje estão no Lucro Presumido e atendem clientes B2C ou optantes do Simples Nacional.",
+      "Pressão por revisão de contratos de longo prazo de SaaS e outsourcing para cláusulas de reequilíbrio tributário."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Polos municipais de tecnologia no PR perderão a ferramenta de atração via redução de ISS para 2% (substituído pelo IBS no destino), exigindo políticas estaduais/municipais de fomento à inovação não tributárias."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão definitiva de CBS/IBS pendente de Resolução do Senado Federal.",
+    "Critérios operacionais detalhados de fiscalização sobre fruição no exterior em contratos de SaaS/nuvem híbridos (art. 79).",
+    "Ausência de dados públicos desagregados por CNAE no PR sobre % de faturamento B2B vs B2C das empresas de TI."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 79, 127 e regra geral)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "Lei Complementar nº 116/2003 (ISS) e legislação de PIS/COFINS",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
+      "tipo": "Legislação Federal"
+    }
+  ]
+}

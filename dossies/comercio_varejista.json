@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Comércio Varejista",
+    "slug": "comercio_varejista",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e RICMS-PR. Alíquotas definitivas de IBS/CBS e percentuais operacionais de cashback/split payment sujeitos a regulamentação estão marcados como lacunas."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "aliquota_modal_pr": "19,5% (Lei PR 21.850/2023)",
+      "tratamento_setorial": "Forte presença de Substituição Tributária (ICMS-ST) no varejo de supermercados, farmácias, autopeças e materiais de construção (com imposto retido na indústria/atacado). Cesta básica estadual no PR possui isenção ampla ao consumidor final. Micro e pequenas empresas utilizam extensivamente o Simples Nacional (DAS unificado).",
+      "lacunas": [
+        "Alíquota efetiva varia conforme NCM (itens com ST, alíquotas reduzidas, isenções da cesta básica ou alíquotas majoradas)."
+      ]
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Real (9,25% não-cumulativo) ou Lucro Presumido (3,65% cumulativo), com ampla incidência de regime monofásico (medicamentos, perfumaria, autopeças, bebidas frias) e alíquota zero em itens da cesta básica; optantes do Simples Nacional recolhem em guia única."
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (estimativa oficial ~26,5%–28% para o padrão geral, com alíquota zero na Cesta Básica Nacional).",
+    "nao_cumulatividade": "Não-cumulatividade plena para varejistas no regime regular, permitindo crédito amplo sobre mercadorias para revenda, aluguel comercial, energia, frete, sistemas/ERP e marketing, além do fim gradual do ICMS-ST.",
+    "mecanismos_operacionais": {
+      "split_payment": "Arts. 31 a 35 da LC 214/2025: meios de pagamento (Pix, cartões, boletos) retêm IBS e CBS no ato da liquidação financeira e repassam ao lojista apenas o valor líquido.",
+      "cashback": "Devolução personalizada de IBS/CBS para famílias inscritas no CadÚnico, vinculada à identificação do CPF no documento fiscal eletrônico.",
+      "simples_nacional": "Mantido com opção de regime regular/híbrido ('por fora' para IBS/CBS) caso o varejista atenda clientes B2B que exijam transferência de crédito integral."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Art. 125 e Anexo I da LC 214/2025 (Cesta Básica Nacional)",
+      "regra": "Alíquota zero (redução de 100%) de IBS e CBS para lista fechada de alimentos essenciais (arroz, feijão, carnes, leite, ovos, etc.)."
+    },
+    {
+      "dispositivo": "Redução de 60% para Alimentos/Higiene/Medicamentos listados (LC 214/2025)",
+      "regra": "Alimentos não incluídos na Cesta Básica Nacional mas listados em anexo específico, além de produtos de higiene pessoal/limpeza básica e medicamentos especificados, contam com redução de 60%."
+    },
+    {
+      "dispositivo": "Simples Nacional (LC 214/2025)",
+      "regra": "Preservação do regime simplificado para micro e pequenas empresas varejistas (B2C), com opção de recolhimento de IBS/CBS pelo regime regular para não perder competitividade em vendas B2B."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Simplificação da frente de caixa com o fim gradual do ICMS-ST e do DIFAL entre estados.",
+      "Ampliação de créditos para redes supermercadistas e varejistas do Lucro Real (energia, aluguel de lojas, logística e tecnologia).",
+      "Estímulo ao consumo popular formalizado via cashback vinculado ao CPF."
+    ],
+    "riscos_e_pressoes": [
+      "Impacto severo no capital de giro com o split payment, pois o varejo deixará de financiar operações temporariamente com o imposto arrecadado entre a venda e o vencimento da guia.",
+      "Necessidade de recadastramento rigoroso de milhares de SKUs (NCM) para distinguir itens com alíquota zero, redução de 60%, alíquota padrão e Imposto Seletivo (ex.: bebidas alcoólicas/açucaradas).",
+      "Risco de aumento de carga nominal em segmentos de vestuário, eletrodomésticos e comércio eletrônico caso a alíquota padrão final fique próxima a 27%–28%."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Comparação entre a atual cesta básica estadual isenta no PR (mais ampla em alguns itens regionais) e a Cesta Básica Nacional da LC 214/2025 (lista fechada)."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de IBS/CBS pendente de Resolução do Senado Federal.",
+    "Cronograma técnico e regras operacionais definitivas de obrigatoriedade do split payment para adquirentes e bancos.",
+    "Percentuais exatos de devolução de cashback sobre o consumo geral de varejo (além de energia/gás/água/telecom)."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 31-35, 125, Anexo I e regras de Cashback/Simples)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "SEFA-PR / RICMS-PR (Alíquota modal 19,5%, ICMS-ST e Cesta Básica PR)",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual PR"
+    }
+  ]
+}

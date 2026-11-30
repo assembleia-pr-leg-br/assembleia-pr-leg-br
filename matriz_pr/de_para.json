@@ -1,0 +1,182 @@
+{
+  "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+  "pacote": "PACOTE 02 - Matriz Normativa do Paraná",
+  "data_geracao": "2026-11-30",
+  "regra_citacao": "Toda afirmação cita norma e artigo verificados; itens sem confirmação literal de artigo estão marcados como 'A CONFIRMAR'.",
+  "marcos_federais_referencia": {
+    "2026_teste": {
+      "descricao": "Ano-teste para calibragem operacional e split payment sem aumento de carga.",
+      "normas": [
+        "EC nº 132/2023 (ADCT, arts. 124 e 125)",
+        "LC nº 214/2025 (arts. 343, 346 e 348)"
+      ],
+      "aliquotas": {
+        "cbs": "0,9% (LC nº 214/2025, art. 346)",
+        "ibs": "0,1% (LC nº 214/2025, art. 343; ADCT, art. 125)"
+      }
+    },
+    "2027_01_01": {
+      "descricao": "Entrada efetiva da CBS e do Imposto Seletivo (IS); extinção de PIS/Pasep e Cofins; redução a zero do IPI (exceto ZFM); manutenção do IBS teste a 0,1% (0,05% estadual + 0,05% municipal).",
+      "normas": [
+        "EC nº 132/2023 (ADCT, art. 126)",
+        "LC nº 214/2025 (arts. 344, parágrafo único, 345 e 347)"
+      ],
+      "aliquotas": {
+        "cbs": "Alíquota de referência da União reduzida em 0,1 p.p. em 2027-2028, salvo combustíveis dos arts. 172 a 180 (LC nº 214/2025, art. 347)",
+        "ibs": "0,1% total, sendo 0,05% estadual e 0,05% municipal em 2027-2028 (LC nº 214/2025, art. 344)"
+      },
+      "impacto_icms_pr": "ICMS estadual continua integralmente vigente em 2027-2028; risco de bitributação ('imposto sobre imposto') caso IBS/CBS/IS integrem a base de cálculo do ICMS da Lei nº 11.580/1996, art. 6º (objeto do PL nº 523/2026 na ALEP-PR, art. A CONFIRMAR). Janela aberta até 31/12/2028 para habilitação de empresas ao Fundo de Compensação perante a RFB (LC nº 214/2025, arts. 384 a 405)."
+    },
+    "2029_2032_transicao": {
+      "descricao": "Substituição gradual do ICMS e ISS pelo IBS, com redução anual de 10% ao ano das alíquotas e dos benefícios fiscais estaduais até extinção em 01/01/2033.",
+      "normas": [
+        "EC nº 132/2023 (ADCT, arts. 128, caput e § 1º, 129 e 130)",
+        "LC nº 214/2025 (arts. 384 a 405 - Fundo de Compensação)"
+      ],
+      "cronograma_reducao_icms_e_beneficios": {
+        "2029": "9/10 (90%) da alíquota e dos benefícios de ICMS vigentes (ADCT, art. 128, caput e § 1º)",
+        "2030": "8/10 (80%) da alíquota e dos benefícios de ICMS vigentes (ADCT, art. 128, caput e § 1º)",
+        "2031": "7/10 (70%) da alíquota e dos benefícios de ICMS vigentes (ADCT, art. 128, caput e § 1º)",
+        "2032": "6/10 (60%) da alíquota e dos benefícios de ICMS vigentes (ADCT, art. 128, caput e § 1º)",
+        "2033_01_01": "Extinção definitiva do ICMS e de seus incentivos fiscais (ADCT, arts. 128 e 129)"
+      }
+    }
+  },
+  "matriz_de_para": [
+    {
+      "id": "PR-ICMS-01",
+      "norma_estadual": "Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Arts. 1º, 2º e 5º",
+      "tema": "Incidência e fato gerador do ICMS (circulação de mercadorias, transporte, comunicação, importação, DIFAL)",
+      "situacao_2027_01_01": "Mantida integralmente a incidência estadual do ICMS (Lei nº 11.580/1996, arts. 1º, 2º e 5º), coexistindo com CBS real (ADCT, art. 126; LC nº 214/2025, art. 347) e IBS teste de 0,05% estadual + 0,05% municipal (LC nº 214/2025, art. 344).",
+      "situacao_2029_2032": "Coexistência gradual com o IBS em expansão; incidência do ICMS sofre redução progressiva de alíquotas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032) conforme EC nº 132/2023 (ADCT, art. 128).",
+      "acao_alep": "ALTERAR durante a transição (compatibilização operacional) e REVOGAR em 01/01/2033 (ADCT, arts. 128 e 129)."
+    },
+    {
+      "id": "PR-ICMS-02",
+      "norma_estadual": "Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Art. 6º (incisos I, III, V e parágrafos)",
+      "tema": "Base de cálculo do ICMS e cálculo 'por dentro'",
+      "situacao_2027_01_01": "Ponto crítico imediato: o art. 6º da Lei nº 11.580/1996 prevê a inclusão de tributos na base de cálculo ('cálculo por dentro'). Sem alteração legislativa estadual (em debate no PL nº 523/2026, art. A CONFIRMAR), há risco de IBS (0,1% - LC nº 214/2025, art. 344), CBS (LC nº 214/2025, art. 347) e IS (ADCT, art. 126) integrarem a base do ICMS.",
+      "situacao_2029_2032": "Com a elevação da alíquota do IBS entre 2029 e 2032 (ADCT, arts. 128 e 130), a não exclusão do IBS/CBS/IS da base de cálculo do art. 6º da Lei nº 11.580/1996 ampliaria o efeito cascata ('imposto sobre imposto').",
+      "acao_alep": "ALTERAR com urgência antes de 01/01/2027 (para excluir IBS, CBS e IS da base do ICMS da Lei nº 11.580/1996, art. 6º) e REVOGAR em 01/01/2033 (ADCT, arts. 128 e 129)."
+    },
+    {
+      "id": "PR-ICMS-03",
+      "norma_estadual": "Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Arts. 11 e 18 a 20",
+      "tema": "Substituição tributária (ICMS-ST) e base de cálculo presumida (MVA)",
+      "situacao_2027_01_01": "Permanece vigente o regime de ICMS-ST estadual (Lei nº 11.580/1996, arts. 11 e 18 a 20). CBS e IBS teste operam em apuração não cumulativa própria (LC nº 214/2025, arts. 344 e 347).",
+      "situacao_2029_2032": "Aplicação proporcional da redução de alíquota do ICMS (9/10 a 6/10 - ADCT, art. 128) impacta o cálculo do imposto retido (Lei nº 11.580/1996, art. 11, § 4º), exigindo recalibragem de MVA/pautas no RICMS/PR (Decreto nº 7.871/2017, art. A CONFIRMAR).",
+      "acao_alep": "ALTERAR (adequação de cálculo na transição 2029-2032) e REVOGAR em 01/01/2033 (ADCT, arts. 128 e 129)."
+    },
+    {
+      "id": "PR-ICMS-04",
+      "norma_estadual": "Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Art. 14",
+      "tema": "Alíquotas internas e interestaduais do ICMS no Paraná",
+      "situacao_2027_01_01": "Alíquotas do art. 14 da Lei nº 11.580/1996 permanecem inalteradas em 2027, convivendo com CBS (LC nº 214/2025, art. 347) e IBS teste de 0,05% estadual + 0,05% municipal (LC nº 214/2025, art. 344).",
+      "situacao_2029_2032": "As alíquotas do art. 14 da Lei nº 11.580/1996 serão multiplicadas por 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032 (ADCT, art. 128, caput).",
+      "acao_alep": "ALTERAR (espelhamento ou remissão expressa ao redutor do ADCT, art. 128) e REVOGAR em 01/01/2033 (ADCT, arts. 128 e 129)."
+    },
+    {
+      "id": "PR-ICMS-05",
+      "norma_estadual": "Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Arts. 23, 24 e 25 (§§ 1º a 3º)",
+      "tema": "Não-cumulatividade, aproveitamento de créditos e saldos credores de ICMS",
+      "situacao_2027_01_01": "Mantida a apuração débito-crédito do ICMS (Lei nº 11.580/1996, arts. 23 a 25), sem compensação cruzada com CBS (art. 347) ou IBS (art. 344) a partir de 2027 (compensação com PIS/Cofins é restrita a 2026 pela LC nº 214/2025, art. 348).",
+      "situacao_2029_2032": "Redução gradual das alíquotas de débito do ICMS (ADCT, art. 128) aumenta o risco de acúmulo de saldos credores (Lei nº 11.580/1996, art. 25, § 1º), demandando regras de aproveitamento/ressarcimento de saldos credores até 2032 (ADCT, art. 134 - A CONFIRMAR numeração exata do artigo no ADCT).",
+      "acao_alep": "ALTERAR (regras de transição e liquidação de saldos credores acumulados) e REVOGAR dispositivos de apuração ordinária em 01/01/2033."
+    },
+    {
+      "id": "PR-FECOP-01",
+      "norma_estadual": "Lei Estadual nº 18.573/2015 e Lei Estadual nº 11.580/1996",
+      "artigo_estadual": "Lei nº 18.573/2015, arts. 1º, 2º, inciso IV, e 50; Lei nº 11.580/1996, art. 14-A",
+      "tema": "Fundo Estadual de Combate à Pobreza (FECOP-PR) — adicional de 2% no ICMS",
+      "situacao_2027_01_01": "Adicional de 2 p.p. do FECOP-PR (Lei nº 18.573/2015, art. 2º, IV; Lei nº 11.580/1996, art. 14-A) segue exigível em 2027-2028 sobre os produtos listados no art. 14-A, simultaneamente à entrada do Imposto Seletivo federal (ADCT, art. 126) sobre itens nocivos.",
+      "situacao_2029_2032": "Por ser adicional vinculado à alíquota do ICMS (Lei nº 18.573/2015, art. 2º, IV), sujeita-se à redução proporcional de 2029 a 2032 (ADCT, art. 128) e perde sua base tributária com a extinção do ICMS em 2033.",
+      "acao_alep": "ALTERAR (redefinir fonte de custeio do FECOP-PR desvinculada do ICMS após 2032) e REVOGAR o art. 2º, IV da Lei nº 18.573/2015 e o art. 14-A da Lei nº 11.580/1996 em 01/01/2033."
+    },
+    {
+      "id": "PR-INC-01",
+      "norma_estadual": "Decreto Estadual nº 7.721/2024 (Programa Paraná Competitivo, com base na Lei nº 11.580/1996)",
+      "artigo_estadual": "Decreto nº 7.721/2024, art. A CONFIRMAR; Lei nº 11.580/1996, art. A CONFIRMAR",
+      "tema": "Paraná Competitivo (parcelamento 10%/90% do ICMS incremental, diferimento energia/gás, crédito presumido e-commerce/portos/inovação)",
+      "situacao_2027_01_01": "Incentivos vigentes sem redução de alíquota em 2027-2028. Contribuintes com benefícios onerosos concedidos até 31/05/2023 devem realizar habilitação perante a RFB entre 01/01/2026 e 31/12/2028 para o Fundo de Compensação (LC nº 214/2025, arts. 384 a 405).",
+      "situacao_2029_2032": "Redução proporcional obrigatória dos benefícios de ICMS em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032) (ADCT, art. 128, § 1º); apenas benefícios onerosos até 31/05/2023 habilitados recebem compensação federal (LC nº 214/2025, arts. 384 a 405).",
+      "acao_alep": "ALTERAR legislação de suporte estadual caso o Paraná crie políticas substitutivas de fomento financeiro não tributário pós-2032; REVOGAR autorizações legais de benefícios de ICMS em 01/01/2033."
+    },
+    {
+      "id": "PR-INC-02",
+      "norma_estadual": "Lei Estadual nº 15.426/2007 (alterada pela Lei nº 16.192/2009)",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Contrapartidas obrigatórias (emprego, ambiente, adimplemento) para incentivos fiscais industriais",
+      "situacao_2027_01_01": "Vigente integralmente para manutenção dos regimes especiais de ICMS no PR e relevante para comprovação de onerosidade/contrapartidas na habilitação ao Fundo de Compensação (LC nº 214/2025, arts. 384 a 405).",
+      "situacao_2029_2032": "Permanece aplicável enquanto houver fruição proporcional do incentivo de ICMS reduzido (ADCT, art. 128, § 1º).",
+      "acao_alep": "ALTERAR (adaptar contrapartidas para eventual fomento financeiro pós-ICMS) ou REVOGAR em 01/01/2033 na parte vinculada ao ICMS."
+    },
+    {
+      "id": "PR-INC-03",
+      "norma_estadual": "Lei Estadual nº 19.777/2018",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Reinstituição, remissão e anistia de benefícios fiscais de ICMS até 08/08/2017 (LC nº 160/2017 e Convênio ICMS 190/2017)",
+      "situacao_2027_01_01": "Base jurídica de regularidade dos benefícios reinstituídos até 2028; comprova a regularidade exigida para acesso ao Fundo de Compensação de Benefícios Fiscais (LC nº 214/2025, arts. 384 a 405).",
+      "situacao_2029_2032": "Benefícios reinstituídos pela Lei nº 19.777/2018 sofrem redução proporcional de 10% ao ano de 2029 a 2032 (ADCT, art. 128, § 1º).",
+      "acao_alep": "MANTER durante a transição como lastro de segurança jurídica do passivo/remissão; REVOGAR efeitos prospectivos sobre ICMS em 01/01/2033."
+    },
+    {
+      "id": "PR-INC-04",
+      "norma_estadual": "Lei Estadual nº 13.212/2001",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Redução de base de cálculo (ex. carga 7%) e diferimento de ICMS para carnes, abate, cesta básica e laticínios",
+      "situacao_2027_01_01": "Vigente no ICMS estadual em 2027-2028; simultaneamente, a CBS real entra em vigor com regras próprias de Cesta Básica Nacional / alíquota zero ou reduzida na LC nº 214/2025 (art. A CONFIRMAR).",
+      "situacao_2029_2032": "Benefício de redução de base de cálculo e diferimento no ICMS reduz proporcionalmente de 2029 a 2032 (ADCT, art. 128, § 1º), migrando para a sistemática nacional de cesta básica/alíquotas reduzidas do IBS/CBS.",
+      "acao_alep": "REVOGAR em 01/01/2033 (extinção do ICMS - ADCT, arts. 128 e 129)."
+    },
+    {
+      "id": "PR-INC-05",
+      "norma_estadual": "Lei Estadual nº 17.043/2011 (PROFICE)",
+      "artigo_estadual": "Art. 7º, inciso II e § 1º",
+      "tema": "Incentivo fiscal cultural (PROFICE) via destinação de parte do saldo devedor de ICMS",
+      "situacao_2027_01_01": "Opera normalmente sobre o saldo devedor de ICMS em 2027-2028.",
+      "situacao_2029_2032": "Base de arrecadação do ICMS cai progressivamente (9/10 a 6/10 - ADCT, art. 128), reduzindo o lastro de ICMS disponível para patrocínio cultural incentivado via art. 7º, II da Lei nº 17.043/2011.",
+      "acao_alep": "ALTERAR o art. 7º, inciso II e § 1º da Lei nº 17.043/2011 para desvincular o financiamento do PROFICE do ICMS (ou migrar para dotação orçamentária/Fundo Estadual de Cultura) antes de 2033."
+    },
+    {
+      "id": "PR-INC-06",
+      "norma_estadual": "Lei Estadual nº 17.742/2013 (PROESPORTE)",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Política de Incentivo ao Esporte (destinação de saldo devedor de ICMS - Regime Normal)",
+      "situacao_2027_01_01": "Opera normalmente sobre o saldo devedor de ICMS em 2027-2028.",
+      "situacao_2029_2032": "Redução progressiva do ICMS (ADCT, art. 128) reduz o teto de renúncia fiscal vinculada ao imposto.",
+      "acao_alep": "ALTERAR a Lei nº 17.742/2013 para substituir o mecanismo de renúncia de ICMS por modelo orçamentário direto antes de 01/01/2033."
+    },
+    {
+      "id": "PR-INC-07",
+      "norma_estadual": "Lei Estadual nº 18.451/2015 (Nota Paraná)",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Programa de cidadania fiscal (créditos e prêmios vinculados ao ICMS)",
+      "situacao_2027_01_01": "Mantido em 2027-2028 com base na arrecadação do ICMS.",
+      "situacao_2029_2032": "Redução gradual do ICMS (ADCT, art. 128) diminui a base de cálculo da devolução vinculada ao ICMS; convivência com o cashback nacional do IBS/CBS (LC nº 214/2025, art. A CONFIRMAR).",
+      "acao_alep": "ALTERAR a Lei nº 18.451/2015 para adequar/integrar o Nota Paraná ao fim do ICMS e ao cashback nacional até 01/01/2033 (ou REVOGAR dispositivos vinculados ao ICMS)."
+    },
+    {
+      "id": "PR-INC-08",
+      "norma_estadual": "Lei Estadual nº 18.466/2015 (CADIN Estadual)",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Vedação ao uso de benefícios fiscais estaduais (isenções, reduções de BC, créditos presumidos) por inscritos no CADIN",
+      "situacao_2027_01_01": "Aplicável integralmente aos benefícios de ICMS em 2027-2028.",
+      "situacao_2029_2032": "Aplicável aos benefícios de ICMS remanescentes (ADCT, art. 128, § 1º).",
+      "acao_alep": "ALTERAR para atualizar referências a benefícios fiscais de ICMS após 2032 (restringindo a tributos estaduais remanescentes como IPVA e ITCMD)."
+    },
+    {
+      "id": "PR-INC-09",
+      "norma_estadual": "Lei Estadual nº 20.374/2020",
+      "artigo_estadual": "Art. A CONFIRMAR",
+      "tema": "Autorização/adaptação tributária estadual para internalização de ajustes do CONFAZ no RICMS/PR (Decreto nº 7.871/2017)",
+      "situacao_2027_01_01": "Permanece operacional para internalização de convênios CONFAZ durante 2027-2028.",
+      "situacao_2029_2032": "Permanece operacional enquanto houver ICMS residual e convênios CONFAZ vigentes.",
+      "acao_alep": "REVOGAR dispositivos específicos de internalização de ICMS/CONFAZ em 01/01/2033."
+    }
+  ]
+}

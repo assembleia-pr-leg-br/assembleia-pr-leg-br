@@ -1,0 +1,23 @@
+[
+  {
+    "AARP_ID": 1,
+    "AARP_NCM_CD": "24021000",
+    "AARP_AARE_ID": 1,
+    "AARP_INICIO_VIGENCIA": "2027-01-01",
+    "AARP_FIM_VIGENCIA": "2033-12-31"
+  },
+  {
+    "AARP_ID": 2,
+    "AARP_NCM_CD": "24022000",
+    "AARP_AARE_ID": 2,
+    "AARP_INICIO_VIGENCIA": "2027-01-01",
+    "AARP_FIM_VIGENCIA": "2033-12-31"
+  },
+  {
+    "AARP_ID": 3,
+    "AARP_NCM_CD": "24029000",
+    "AARP_AARE_ID": 2,
+    "AARP_INICIO_VIGENCIA": "2027-01-01",
+    "AARP_FIM_VIGENCIA": "2033-12-31"
+  }
+]

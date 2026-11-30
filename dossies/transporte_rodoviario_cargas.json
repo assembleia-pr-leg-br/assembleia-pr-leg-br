@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "projeto": "Observatório Legislativo Reforma Tributária ALEP-PR",
+    "pacote": "P03 - Dossiês Setoriais do Paraná",
+    "setor": "Transporte Rodoviário de Cargas",
+    "slug": "transporte_rodoviario_cargas",
+    "uf": "PR",
+    "data_referencia": "2026-11-30",
+    "nota_metodologica": "Comparativo estruturado com base na LC 214/2025 e RICMS-PR. Alíquotas definitivas de IBS/CBS e percentual regulamentar do crédito presumido do TAC marcados como lacunas."
+  },
+  "regime_atual": {
+    "icms_pr": {
+      "aliquota_modal_pr": "19,5% (transporte intermunicipal/interestadual interno no PR; interestaduais 7% ou 12% conforme destino)",
+      "tratamento_setorial": "Transportadoras no PR frequentemente optam pelo crédito presumido de ICMS (Convênio ICMS 106/96 — tradicionalmente 20% do valor do ICMS devido, em substituição ao aproveitamento de créditos de insumos), além de regimes de isenção/redução em operações vinculadas à exportação.",
+      "iss": "Transporte estritamente intramunicipal (dentro do mesmo município) é tributado atualmente pelo ISS municipal (2% a 5%)."
+    },
+    "pis_cofins": {
+      "regime_geral": "Lucro Real (9,25% não-cumulativo) com restrições e contenciosos sobre conceito de insumo (pedágio, rastreamento, pneus, manutenção, subcontratação de TAC); ou Lucro Presumido (3,65% cumulativo sem créditos)."
+    }
+  },
+  "novo_regime_lc_214_2025": {
+    "tributos": [
+      "CBS (Federal)",
+      "IBS (Estadual/Municipal)"
+    ],
+    "aliquota_referencia_padrao": "A definir pelo Senado Federal (setor sujeito à alíquota padrão integral, sem redução de alíquota).",
+    "nao_cumulatividade": "Não-cumulatividade plena: transportadoras no regime regular passam a tomar crédito amplo sobre óleo diesel/biodiesel, pedágios, pneus, peças, manutenção da frota, seguros de carga/veículos, rastreamento/telemetria e softwares (TMS/ERP).",
+    "mecanismos_operacionais": {
+      "tributacao_destino": "Art. 11 da LC 214/2025: IBS devido no destino (local de entrega/disponibilização da mercadoria indicado no CT-e), exigindo atualização cadastral e emissão precisa do CT-e.",
+      "fim_credito_presumido_icms": "Extinção gradual do crédito presumido estadual de ICMS (Convênio 106/96) durante a transição 2029–2032."
+    }
+  },
+  "reducoes_e_regimes_diferenciados_lc_214_2025": [
+    {
+      "dispositivo": "Regra Geral da LC 214/2025 (Sem redução para cargas)",
+      "regra": "Diferente do transporte coletivo de passageiros (que recebeu redução de 60%), o transporte rodoviário de CARGAS NÃO possui redução de alíquota de IBS e CBS, submetendo-se à alíquota padrão."
+    },
+    {
+      "dispositivo": "Crédito Presumido na Contratação de TAC (LC 214/2025)",
+      "regra": "Transportador Autônomo de Cargas (TAC) pessoa física ou MEI não é contribuinte regular; a empresa contratante (regime regular) pode apropriar crédito presumido de IBS/CBS na contratação do TAC devidamente documentada, nos moldes e percentuais regulamentados pelo Fisco."
+    },
+    {
+      "dispositivo": "Arts. 172 a 180 da LC 214/2025 (Combustíveis Monofásicos)",
+      "regra": "Óleo diesel e biodiesel têm incidência monofásica uniforme nacional; transportadoras no regime regular mantêm direito ao crédito de IBS/CBS sobre combustível utilizado na prestação de serviço de transporte."
+    }
+  ],
+  "impacto_pratico_parana": {
+    "ganhos_esperados": [
+      "Fim da guerra de créditos e glosas sobre insumos operacionais (diesel, pedágio, manutenção, pneus e telemetria), reduzindo passivos contenciosos.",
+      "Para clientes B2B (agroindústrias e indústrias do PR), o frete passa a gerar crédito integral de IBS/CBS, neutralizando o aumento de alíquota nominal na cadeia produtiva."
+    ],
+    "riscos_e_pressoes": [
+      "Forte impacto em transportadoras atualmente no Lucro Presumido (3,65% PIS/COFINS + ICMS com crédito presumido) ou com baixa proporção de insumos tributados (ex.: folha salarial de motoristas não gera crédito).",
+      "Risco de perda de competitividade em fretes para tomadores não contribuintes (B2C ou produtores rurais < R$ 3,6M) caso não haja repasse de crédito.",
+      "Adequação complexa de sistemas de CT-e para apuração do IBS no município de destino da entrega."
+    ],
+    "pontos_atencao_alep_pr": [
+      "Paraná é corredor logístico estratégico (escoamento de safra para Paranaguá e ligação Mercosul/Sudeste-Sul); alteração no custo do frete impacta diretamente a competitividade de grãos, madeira e manufaturados paranaenses."
+    ]
+  },
+  "lacunas_e_pendencias": [
+    "Alíquota padrão exata de CBS e IBS pendente de Resolução do Senado Federal.",
+    "Percentual definitivo do crédito presumido de IBS/CBS aplicável à contratação de TAC pessoa física/MEI (dependente de regulamentação/ato infralegal).",
+    "Valor específico das alíquotas ad rem (R$/litro) de IBS/CBS sobre óleo diesel e biodiesel na transição."
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Complementar nº 214/2025 (Arts. 11, 172-180 e regras de TAC)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "Legislação Federal"
+    },
+    {
+      "titulo": "RICMS-PR / Convênio ICMS 106/96",
+      "url": "https://www.fazenda.pr.gov.br/",
+      "tipo": "Legislação Estadual/CONFAZ"
+    }
+  ]
+}
