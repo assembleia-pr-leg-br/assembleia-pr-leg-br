@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "agronegocio_graos_proteina",
+    "name": "Agronegócio (Grãos e Proteína Animal)",
+    "pibShare": "33,8% do PIB Paranaense",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Cadeia de grãos (soja, milho, trigo) e proteína animal (aves, suínos, bovinos, peixes) opera no PR com amplo uso de diferimento nas operações internas com produtor rural, isenção de ICMS na cesta básica ao consumidor final (incluindo proteínas animais no varejo interno do PR), além de imunidade/não incidência nas exportações (Lei Kandir).",
+      "pisCofins": "Suspensão de PIS/COFINS na venda de grãos e animais vivos para agroindústrias no Lucro Real (Lei 10.925/2004), com direito a crédito presumido pela agroindústria adquirente; alíquota zero em itens específicos de rações, fertilizantes, defensivos e carnes na ponta final; imunidade nas exportações.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Carga efetiva de ICMS em operações interestaduais (7% ou 12%) e acúmulo de saldo credor exportador dependem do perfil de cada frigorífico/esmagadora."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena para contribuintes no regime regular (frigoríficos, esmagadoras, tradings e produtores optantes), eliminando o resíduo tributário oculto sobre energia, frete, embalagens, máquinas e serviços."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Produtores rurais acima de R$ 3,6M/ano ou com alto investimento em máquinas/tecnologia precisarão avaliar a opção pelo regime regular para não perder créditos.",
+        "Insumos com redução de 60% (e não 100%) podem gerar variação de custo financeiro caso o produtor não contribuinte não consiga repassar integralmente o imposto via preço/crédito presumido."
+      ],
+      "oportunidades": [
+        "Proteção direta à avicultura e suinocultura integradas do Paraná (art. 164), evitando burocratização fiscal para milhares de pequenos produtores integrados.",
+        "Desoneração de proteínas animais no consumo nacional via Anexo I (alíquota zero), mantendo competitividade das carnes paranaenses no mercado doméstico.",
+        "Fim do acúmulo crônico de créditos de ICMS/PIS/COFINS na exportação de soja, milho e frango pelo Porto de Paranaguá, caso o ressarcimento eletrônico do IBS/CBS funcione nos prazos legais."
+      ],
+      "recomendacoes": [
+        "Monitoramento da transição dos regimes de diferimento e créditos presumidos de ICMS-PR (2029–2032) para evitar perda de competitividade frente a outros estados produtores."
+      ]
+    }
+  },
+  {
+    "slug": "comercio_varejista",
+    "name": "Comércio Varejista",
+    "pibShare": "Maior gerador de empregos formais do PR",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Forte presença de Substituição Tributária (ICMS-ST) no varejo de supermercados, farmácias, autopeças e materiais de construção (com imposto retido na indústria/atacado). Cesta básica estadual no PR possui isenção ampla ao consumidor final. Micro e pequenas empresas utilizam extensivamente o Simples Nacional (DAS unificado).",
+      "pisCofins": "Lucro Real (9,25% não-cumulativo) ou Lucro Presumido (3,65% cumulativo), com ampla incidência de regime monofásico (medicamentos, perfumaria, autopeças, bebidas frias) e alíquota zero em itens da cesta básica; optantes do Simples Nacional recolhem em guia única.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Alíquota efetiva varia conforme NCM (itens com ST, alíquotas reduzidas, isenções da cesta básica ou alíquotas majoradas)."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena para varejistas no regime regular, permitindo crédito amplo sobre mercadorias para revenda, aluguel comercial, energia, frete, sistemas/ERP e marketing, além do fim gradual do ICMS-ST."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Impacto severo no capital de giro com o split payment, pois o varejo deixará de financiar operações temporariamente com o imposto arrecadado entre a venda e o vencimento da guia.",
+        "Necessidade de recadastramento rigoroso de milhares de SKUs (NCM) para distinguir itens com alíquota zero, redução de 60%, alíquota padrão e Imposto Seletivo (ex.: bebidas alcoólicas/açucaradas).",
+        "Risco de aumento de carga nominal em segmentos de vestuário, eletrodomésticos e comércio eletrônico caso a alíquota padrão final fique próxima a 27%–28%."
+      ],
+      "oportunidades": [
+        "Simplificação da frente de caixa com o fim gradual do ICMS-ST e do DIFAL entre estados.",
+        "Ampliação de créditos para redes supermercadistas e varejistas do Lucro Real (energia, aluguel de lojas, logística e tecnologia).",
+        "Estímulo ao consumo popular formalizado via cashback vinculado ao CPF."
+      ],
+      "recomendacoes": [
+        "Comparação entre a atual cesta básica estadual isenta no PR (mais ampla em alguns itens regionais) e a Cesta Básica Nacional da LC 214/2025 (lista fechada)."
+      ]
+    }
+  },
+  {
+    "slug": "cooperativas_agroindustriais",
+    "name": "Cooperativas Agroindustriais",
+    "pibShare": "Mais de 60% da safra paranaense",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023, vigência a partir de 18/03/2024, art. 17, V, RICMS-PR)",
+      "beneficioFiscal": "Operações internas com insumos e produtos agropecuários no PR contam amplamente com diferimento (especialmente na entrega do cooperado à cooperativa), redução de base de cálculo ou isenção (ex.: produtos da cesta básica na saída ao consumidor final). Operações interestaduais seguem alíquotas de 7% ou 12% (ou 4% importados), com forte dependência de regimes especiais e créditos presumidos estaduais.",
+      "pisCofins": "Lucro Real (não-cumulativo: 1,65% PIS e 7,6% COFINS = 9,25%) com exclusões/deduções específicas aplicáveis às sociedades cooperativas (atos cooperativos e sobras), além de suspensão de PIS/COFINS na venda de insumos/matérias-primas agropecuárias (Leis 10.925/2004 e 12.350/2010) e crédito presumido agroindustrial.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Alíquota efetiva varia conforme NCM (grãos, leite, carnes, derivados industrializados) e enquadramento em diferimento ou crédito presumido específico do RICMS-PR."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena sobre aquisições de bens e serviços ligados à atividade econômica, com possibilidade de transferência de créditos do associado contribuinte para a cooperativa (art. 272 da LC 214/2025)."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Decisão estratégica anual (irretratável no ano-calendário) entre optar pelo regime específico do art. 271 ou permanecer no regime regular, exigindo modelagem por mix de vendas (mercado interno, exportação, B2B vs consumidor final).",
+        "Risco de acúmulo de créditos ou anulação de créditos no fornecimento de insumos a pequenos cooperados não contribuintes.",
+        "Pressão sobre fluxo de caixa pelo split payment nas vendas tributadas a terceiros e necessidade de adequação de ERPs cooperativos."
+      ],
+      "oportunidades": [
+        "Segurança jurídica constitucional e infraconstitucional para o ato cooperativo no PR (evitando contenciosos históricos de PIS/COFINS e ICMS sobre repasses e insumos aos associados).",
+        "Manutenção de competitividade nas operações integradas entre cooperativas singulares e centrais paranaenses (forte presença no Oeste, Sudoeste, Norte e Campos Gerais).",
+        "Desoneração de investimentos industriais (bens de capital/armazenagem/agroindústria) com aproveitamento pleno de créditos."
+      ],
+      "recomendacoes": [
+        "Substituição gradual de benefícios de ICMS-PR (créditos presumidos e diferimentos estaduais) até 2032, demandando acompanhamento do Fundo de Compensação de Benefícios Fiscais.",
+        "Impacto na arrecadação municipal/estadual de polos cooperativistas exportadores com a transição para o princípio do destino."
+      ]
+    }
+  },
+  {
+    "slug": "energia_telecom",
+    "name": "Energia Elétrica e Telecomunicações",
+    "pibShare": "Infraestrutura estratégica e arrecadação de ICMS",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Regime ordinário de ICMS.",
+      "pisCofins": "Lucro Real (9,25% não-cumulativo) para distribuidoras, geradoras e operadoras de telecom, além de encargos setoriais específicos (FUST, FUNTTEL, CDE) fora da base de ICMS/PIS/COFINS em hipóteses específicas.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Regras específicas de ICMS sobre geração distribuída (GD) e subvenções/tarifa social dependem de convênios CONFAZ e enquadramento regulatório."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena: empresas e indústrias do regime regular passam a aproveitar créditos integrais de IBS/CBS sobre energia elétrica e serviços de telecomunicação consumidos em suas atividades econômicas (eliminando restrições históricas do ICMS sobre energia administrativa/comercial)."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "15,6% (Alíquota Padrão Estimada)",
+      "aliquotaCBS": "8,8% (Alíquota Padrão Estimada)",
+      "tratamentoEspecial": "Regime Geral Não-Cumulativo"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Para o consumidor residencial fora do CadÚnico (B2C) e para o produtor rural não contribuinte, a migração da carga atual (~19%/19,5% ICMS + 9,25% PIS/COFINS com base em cascata) para a alíquota padrão única (~26,5%–28%) pode alterar o valor final da fatura dependendo da calibragem final da alíquota.",
+        "Perda da alíquota diferenciada de 18% para eletrificação rural no PR na transição para o IBS."
+      ],
+      "oportunidades": [
+        "Desoneração indireta para indústrias, comércios e prestadores de serviços paranaenses no regime regular, que passam a creditar-se integralmente do IBS/CBS pago em energia elétrica e telecomunicações.",
+        "Proteção de consumidores vulneráveis via mecanismo de cashback na conta de luz e telecom."
+      ],
+      "recomendacoes": [
+        "Impacto arrecadatório para o Estado do Paraná: energia e telecomunicações são historicamente grandes geradores de ICMS na origem/distribuição; com a transição para o IBS no destino, há redistribuição federativa relevante."
+      ]
+    }
+  },
+  {
+    "slug": "industria_transformacao",
+    "name": "Indústria de Transformação",
+    "pibShare": "27,2% do PIB Paranaense",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Ampla utilização de Substituição Tributária (ICMS-ST) em diversos segmentos (autopeças, materiais de construção, bebidas, eletroeletrônicos, etc.) e incentivos fiscais estaduais (ex.: programa Paraná Competitivo com dilação de prazo / créditos presumidos / diferimento em bens de capital e insumos).",
+      "pisCofins": "Lucro Real (9,25% não-cumulativo) com limitações ao conceito de insumo e aproveitamento parcelado/restrito de créditos sobre ativo imobilizado; ou Lucro Presumido (3,65%).",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Carga efetiva de ICMS varia fortemente conforme NCM, incidência de ICMS-ST (MVA) e enquadramento individual em regimes do Paraná Competitivo."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena e crédito financeiro amplo: aquisição de bens de capital (máquinas e equipamentos), energia, telecomunicações, serviços de TI, logística e insumos industriais passam a gerar crédito integral e imediato de IBS/CBS."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Perda gradual dos benefícios fiscais estaduais de ICMS (Paraná Competitivo) até 2032, podendo alterar a atratividade locacional do PR frente a outros estados se não houver novas políticas de desenvolvimento não tributárias.",
+        "Pressão severa sobre o capital de giro causada pelo split payment em vendas industriais com prazos longos de faturamento.",
+        "Impacto do Imposto Seletivo no polo automotivo da Região Metropolitana de Curitiba e em indústrias de bebidas."
+      ],
+      "oportunidades": [
+        "Eliminação do efeito cascata ('resíduo tributário') em cadeias longas da indústria paranaense (automotiva, metalmecânica, papel e celulose, madeira/móveis, linha branca e alimentos).",
+        "Desoneração completa de investimentos em modernização fabril (máquinas, automação, energia) e exportações industriais.",
+        "Fim da complexidade interestadual de DIFAL e ICMS-ST."
+      ],
+      "recomendacoes": [
+        "Acompanhamento da transição dos incentivos do Paraná Competitivo e acesso das indústrias paranaenses ao Fundo de Compensação de Benefícios Fiscais (EC 132/2023)."
+      ]
+    }
+  },
+  {
+    "slug": "saude_educacao",
+    "name": "Saúde e Educação",
+    "pibShare": "Serviços essenciais com desoneração constitucional",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Não incide sobre prestação de serviços de saúde e educação; incide sobre aquisição de insumos médicos, medicamentos e equipamentos (19,5% modal no PR ou convênios de isenção específicos para equipamentos/medicamentos hospitalares).",
+      "pisCofins": "Lucro Presumido (3,65% cumulativo) amplamente adotado por clínicas, laboratórios e instituições privadas de ensino; ou Lucro Real (9,25% não-cumulativo) em grandes redes hospitalares. Entidades beneficentes/filantrópicas certificadas (CEBAS) e instituições de educação sem fins lucrativos gozam de imunidade/isenção.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Aguardando regulamentação complementar do Comitê Gestor."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena sobre insumos tributados (energia, equipamentos médicos/laboratoriais, software de gestão, manutenção, insumos hospitalares), compensando parte da elevação nominal frente ao antigo regime cumulativo."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Como saúde e educação são intensivos em folha salarial (que não gera crédito) e atualmente operam majoritariamente no Lucro Presumido (3,65% + ISS de 2%–5%), mesmo com redução de 60% (40% de ~27% = ~10,8%), pode haver aumento de carga tributária nominal para prestadores B2C.",
+        "Necessidade de segregar receitas educacionais principais (redução de 60%) de receitas acessórias (alíquota cheia) nas escolas e universidades privadas do PR."
+      ],
+      "oportunidades": [
+        "Segurança jurídica na exclusão de glosas médicas da base de cálculo (reduzindo bitributação histórica de clínicas e hospitais no PR).",
+        "Aproveitamento amplo de créditos na modernização de equipamentos hospitalares, laboratoriais e infraestrutura educacional.",
+        "Manutenção de imunidade constitucional para instituições educacionais e de assistência social sem fins lucrativos (CEBAS)."
+      ],
+      "recomendacoes": [
+        "Impacto potencial sobre mensalidades escolares e serviços de saúde privados no PR, além de atenção aos convênios de saúde prestados por santas casas e hospitais filantrópicos paranaenses."
+      ]
+    }
+  },
+  {
+    "slug": "servicos_ti",
+    "name": "Serviços e Tecnologia da Informação (TI)",
+    "pibShare": "Polo de tecnologia de Curitiba, Londrina e Maringá",
+    "regimeAtual": {
+      "icmsModal": "19,5% (Lei PR 21.850/2023)",
+      "beneficioFiscal": "Regime ordinário de ICMS.",
+      "pisCofins": "Regime geral de PIS/COFINS.",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Aguardando regulamentação complementar do Comitê Gestor."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena sobre insumos tecnológicos (cloud computing, licenças de software de terceiros, servidores, hardware, energia, aluguel e serviços especializados). Folha de pagamento continua NÃO gerando crédito de IBS/CBS."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "15,6% (Alíquota Padrão Estimada)",
+      "aliquotaCBS": "8,8% (Alíquota Padrão Estimada)",
+      "tratamentoEspecial": "Regime Geral Não-Cumulativo"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Forte aumento da carga nominal para empresas de serviços e TI intensivas em mão de obra (folha não gera crédito) que hoje estão no Lucro Presumido e atendem clientes B2C ou optantes do Simples Nacional.",
+        "Pressão por revisão de contratos de longo prazo de SaaS e outsourcing para cláusulas de reequilíbrio tributário."
+      ],
+      "oportunidades": [
+        "Empresas de TI que vendem para clientes B2B no regime regular passam a transferir 100% de crédito de IBS/CBS ao contratante, reduzindo a resistência comercial ao repasse de preço.",
+        "Exportadoras de software e serviços digitais do PR (polos de Curitiba, Londrina, Maringá, Pato Branco, Cascavel) mantêm imunidade e passam a recuperar créditos de infraestrutura e nuvem."
+      ],
+      "recomendacoes": [
+        "Polos municipais de tecnologia no PR perderão a ferramenta de atração via redução de ISS para 2% (substituído pelo IBS no destino), exigindo políticas estaduais/municipais de fomento à inovação não tributárias."
+      ]
+    }
+  },
+  {
+    "slug": "transporte_rodoviario_cargas",
+    "name": "Transporte Rodoviário de Cargas",
+    "pibShare": "Eixo logístico vital (Porto de Paranaguá)",
+    "regimeAtual": {
+      "icmsModal": "19,5% (transporte intermunicipal/interestadual interno no PR; interestaduais 7% ou 12% conforme destino)",
+      "beneficioFiscal": "Transportadoras no PR frequentemente optam pelo crédito presumido de ICMS (Convênio ICMS 106/96 — tradicionalmente 20% do valor do ICMS devido, em substituição ao aproveitamento de créditos de insumos), além de regimes de isenção/redução em operações vinculadas à exportação.",
+      "pisCofins": "Lucro Real (9,25% não-cumulativo) com restrições e contenciosos sobre conceito de insumo (pedágio, rastreamento, pneus, manutenção, subcontratação de TAC); ou Lucro Presumido (3,65% cumulativo sem créditos).",
+      "cargaEfetiva": "3,5% a 16,5% (conforme cadeia e incentivos)",
+      "detalhes": "Aguardando regulamentação complementar do Comitê Gestor."
+    },
+    "regime2027": {
+      "cbsTeste": "CBS teste de 0,9% compensável com PIS/COFINS em extinção.",
+      "impactoImediato": "Não-cumulatividade plena: transportadoras no regime regular passam a tomar crédito amplo sobre óleo diesel/biodiesel, pedágios, pneus, peças, manutenção da frota, seguros de carga/veículos, rastreamento/telemetria e softwares (TMS/ERP)."
+    },
+    "transicao20292032": {
+      "cronograma": "Transição gradual do ICMS para o IBS (1/10 em 2029 até 4/10 em 2032) conforme ADCT art. 128.",
+      "aliquotaIBS": "6,24% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "aliquotaCBS": "3,52% (c/ Redução de 60%) / 0,00% (Cesta Básica)",
+      "tratamentoEspecial": "Redução de 60% (LC 214/2025) e Cesta Básica Nacional"
+    },
+    "analiseAlep": {
+      "riscos": [
+        "Forte impacto em transportadoras atualmente no Lucro Presumido (3,65% PIS/COFINS + ICMS com crédito presumido) ou com baixa proporção de insumos tributados (ex.: folha salarial de motoristas não gera crédito).",
+        "Risco de perda de competitividade em fretes para tomadores não contribuintes (B2C ou produtores rurais < R$ 3,6M) caso não haja repasse de crédito.",
+        "Adequação complexa de sistemas de CT-e para apuração do IBS no município de destino da entrega."
+      ],
+      "oportunidades": [
+        "Fim da guerra de créditos e glosas sobre insumos operacionais (diesel, pedágio, manutenção, pneus e telemetria), reduzindo passivos contenciosos.",
+        "Para clientes B2B (agroindústrias e indústrias do PR), o frete passa a gerar crédito integral de IBS/CBS, neutralizando o aumento de alíquota nominal na cadeia produtiva."
+      ],
+      "recomendacoes": [
+        "Paraná é corredor logístico estratégico (escoamento de safra para Paranaguá e ligação Mercosul/Sudeste-Sul); alteração no custo do frete impacta diretamente a competitividade de grãos, madeira e manufaturados paranaenses."
+      ]
+    }
+  }
+]
